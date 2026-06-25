@@ -1,0 +1,55 @@
+#section1{
+    /* border: 2px solid red; */
+    height: 480px;
+    width: 55%;
+    margin: auto;
+    line-height: 1.2;
+    padding-top: 100px;
+    padding-left: 4.8rem;
+    line-height: 4rem;
+}
+#first-section{
+    background-color: #96f0b6;
+
+}
+
+#section1 h1{
+    font-weight: 700;
+    font-size: 2.5em;
+}
+
+#section1 h2{
+    font-size: 24px;
+    padding-left: 6.6em;
+    font-weight: 400;
+}
+
+#section1 button{
+    margin-top: 20px;
+    margin-left: 20em;
+    height: 3rem;
+    width: 10rem;
+    border-radius: 30px;
+    font-weight: 800;
+    background-color:black ;
+    color: white;
+}
+button:hover{
+    cursor: pointer;
+    transition: ease-in-out 6s;
+    transition-duration: 1s;
+    
+}
+
+#section1 p{
+    margin-top: 35px;
+    margin-left: 40px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: normal;
+    
+}
+
+#section1 p span{
+    padding-left: 60px;   
+}

@@ -1,0 +1,44 @@
+#section2{  
+    /* border: 2px solid red; */
+    height: 75vh;
+    width: 75%;
+    margin: auto;
+}
+#heading{
+    font-size: 2.4em;
+    margin-top: 2.2em;
+    margin-left: 9.5em;
+}
+#sub-section2 ol{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#sub-section2 img{
+    height: 9em;
+    margin-top: 3em;
+}
+#second-ol h1{
+    margin-left: 20px;
+    padding-top: 38px;
+    font-size: 20px;
+    line-height: 2em;
+    gap: 50px;
+}
+#second-ol div h1{
+    margin-left: -20px;
+}
+#second-ol div p{
+    padding-top: 10px;
+    margin-left: -50px;
+    font-size: 15px;
+    font-weight: 100;
+    text-indent: 30px;
+    word-spacing: 1px;
+}
+#second-ol div span{
+    font-size: 14px;
+    font-weight: 300;
+    text-indent: 80px;
+}
